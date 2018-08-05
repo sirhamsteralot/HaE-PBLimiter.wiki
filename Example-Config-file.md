@@ -5,7 +5,8 @@ an example configuration file will look like this:
  <ProfilerConfig xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
    <SerializeWrapTicks>25</SerializeWrapTicks>
    <SerializeWrapTime>0.5</SerializeWrapTime>
- </ProfilerConfig>```
+ </ProfilerConfig>
+```
 
 SerializeWrapTicks: the amount of ticks the PB will wait before profiling. this is to prevent the jitter from killing the PB due to it taking a while to complete.
 
