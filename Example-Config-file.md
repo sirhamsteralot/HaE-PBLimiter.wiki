@@ -30,6 +30,6 @@ SerializeWrapTicks: the amount of ticks the PB will wait before profiling. this 
 SerializeWrapTime: the maximum average runtime in Milliseconds a programmable block may take, any pbs going over this value will be damaged due to "overheating".
 
 SerializeWrapPlayerOverrides: a list of overrides;
-    Name: the playername.
-    PersonalMaxMs: max MS override for that playername.
-    OverrideEnabled: if the override is enabled for that player.
+- Name: the playername.
+- PersonalMaxMs: max MS override for that playername.
+- OverrideEnabled: if the override is enabled for that player.
