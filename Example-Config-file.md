@@ -1,27 +1,24 @@
 an example configuration file will look like this:
 
 ```xml
+<?xml version="1.0" encoding="utf-8"?>
 <ProfilerConfig xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
+<!-- Number of ticks the limiter runs default 20 ticks -->
   <SerializeWrapTicks>20</SerializeWrapTicks>
+<!-- maximum performance usage of pb allowed default .5ms (500us) -->
   <SerializeWrapTime>0.5</SerializeWrapTime>
+<!-- Check this option to only allow the above value per-player i.e. one player can only use .5ms by default for ALL PB they own. -->
   <SerializeWrapPerPlayer>false</SerializeWrapPerPlayer>
+<!-- Insert player overrides here in ms example...
   <SerializeWrapPlayerOverrides>
     <Player>
       <Name>SirHamsterAlot</Name>
       <PersonalMaxMs>10</PersonalMaxMs>
       <OverrideEnabled>true</OverrideEnabled>
     </Player>
-    <Player>
-      <Name>Hamster</Name>
-      <PersonalMaxMs>10</PersonalMaxMs>
-      <OverrideEnabled>false</OverrideEnabled>
-    </Player>
-    <Player>
-      <Name>dasd</Name>
-      <PersonalMaxMs>0</PersonalMaxMs>
-      <OverrideEnabled>false</OverrideEnabled>
-    </Player>
   </SerializeWrapPlayerOverrides>
+ -->
+  <SerializeWrapPlayerOverrides />
 </ProfilerConfig>
 ```
 
