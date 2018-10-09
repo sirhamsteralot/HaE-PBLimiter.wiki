@@ -17,7 +17,6 @@ an example configuration file will look like this:
       <OverrideEnabled>true</OverrideEnabled>
     </Player>
   </SerializeWrapPlayerOverrides>
-  <SerializeWrapPlayerOverrides />
 </ProfilerConfig>
 ```
 
