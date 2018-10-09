@@ -9,7 +9,7 @@ an example configuration file will look like this:
   <SerializeWrapTime>0.5</SerializeWrapTime>
 <!-- Check this option to only allow the above value per-player i.e. one player can only use .5ms by default for ALL PB they own. -->
   <SerializeWrapPerPlayer>false</SerializeWrapPerPlayer>
-<!-- Insert player overrides here in ms example...
+<!-- Insert player overrides here in ms example...-->
   <SerializeWrapPlayerOverrides>
     <Player>
       <Name>SirHamsterAlot</Name>
@@ -17,7 +17,6 @@ an example configuration file will look like this:
       <OverrideEnabled>true</OverrideEnabled>
     </Player>
   </SerializeWrapPlayerOverrides>
- -->
   <SerializeWrapPlayerOverrides />
 </ProfilerConfig>
 ```
