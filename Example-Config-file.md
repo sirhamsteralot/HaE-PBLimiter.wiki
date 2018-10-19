@@ -7,6 +7,8 @@ an example configuration file will look like this:
   <SerializeWrapTicks>20</SerializeWrapTicks>
 <!-- maximum performance usage of pb allowed default .5ms (500us) -->
   <SerializeWrapTime>0.5</SerializeWrapTime>
+<!-- how sensitive the limiter is to change. lower values will give more accurate picture but react less quickly to change in the pb runtime. default .01 -->
+<SerializeWrapSignificance>0.01</SerializeWrapSignificance>
 <!-- Check this option to only allow the above value per-player i.e. one player can only use .5ms by default for ALL PB they own. -->
   <SerializeWrapPerPlayer>false</SerializeWrapPerPlayer>
 <!-- Insert player overrides here in ms example...-->
