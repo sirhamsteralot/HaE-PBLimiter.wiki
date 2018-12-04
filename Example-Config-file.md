@@ -26,7 +26,7 @@ SerializeWrapTicks: the amount of ticks the PB will wait before profiling. this 
 
 SerializeWrapTime: the maximum average runtime in Milliseconds a programmable block may take, any pbs going over this value will be damaged due to "overheating".
 
-SerializeWrapPerPlayer: this will count all pbs a player owns together and burn them based on that, aka you have 1ms for a player to run **ALL** of their scripts
+SerializeWrapPerPlayer: this will count all pbs a player owns together and burn them based on that, aka you have 1ms for a player to run **ALL** of their scripts instead of counting per script individually
 
 SerializeWrapPlayerOverrides: a list of overrides;
 - Name: the playername.
