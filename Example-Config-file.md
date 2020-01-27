@@ -30,11 +30,18 @@ an example configuration file will look like this:
 
 SerializeWrapTicks: the amount of ticks the PB will wait before profiling. this is to prevent the jitter from killing the PB due to it taking a while to complete.
 
+SerializeWrapViolationsMult: Amount the damage gets multiplied by when multiple violations occur within a server restart.
+
+SerializeWrapTimeOutTime: amount of time after which non updating pb's get dropped from the perplayer setting
+
 SerializeWrapTime: the maximum average runtime in Milliseconds a programmable block may take, any pbs going over this value will be damaged due to "overheating".
 
-SerializeWrapPerPlayer: this will count all pbs a player owns together and burn them based on that, aka you have 1ms for a player to run **ALL** of their scripts instead of counting per script individually
+SerializeWrapPerPlayer: this will count all pbs a player owns together and burn them based on that, aka you have 1ms for a player to run **ALL** of their scripts instead of counting per script individually.
+
+TakeIngameMeasurement: To use its inbuild injected timer or to take the time from vanilla. true by default and reccomended to leave true.
 
 SerializeWrapPlayerOverrides: a list of overrides;
 - Name: the playername.
+- SteamId: the steamid (optional, leave as 0 to just use the name)
 - PersonalMaxMs: max MS override for that playername.
 - OverrideEnabled: if the override is enabled for that player.
