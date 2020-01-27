@@ -5,8 +5,12 @@ an example configuration file will look like this:
 <ProfilerConfig xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance">
 <!-- Number of ticks the limiter runs default 20 ticks -->
   <SerializeWrapTicks>20</SerializeWrapTicks>
+<!-- Amount the damage gets multiplied by when multiple violations occur within a server restart -->
+  <SerializeWrapViolationsMult>0</SerializeWrapViolationsMult>
 <!-- maximum performance usage of pb allowed default .5ms (500us) -->
   <SerializeWrapTime>0.5</SerializeWrapTime>
+<!-- amount of time after which non updating pb's get dropped from the perplayer setting -->
+  <SerializeWrapTimeOutTime>300</SerializeWrapTimeOutTime>
 <!-- how sensitive the limiter is to change. lower values will give more accurate picture but react less quickly to change in the pb runtime. default .01 -->
 <SerializeWrapSignificance>0.01</SerializeWrapSignificance>
 <!-- Check this option to only allow the above value per-player i.e. one player can only use .5ms by default for ALL PB they own. -->
@@ -15,10 +19,12 @@ an example configuration file will look like this:
   <SerializeWrapPlayerOverrides>
     <Player>
       <Name>SirHamsterAlot</Name>
+      <SteamId>0</SteamId>
       <PersonalMaxMs>10</PersonalMaxMs>
       <OverrideEnabled>true</OverrideEnabled>
     </Player>
   </SerializeWrapPlayerOverrides>
+  <TakeIngameMeasurement>true</TakeIngameMeasurement>
 </ProfilerConfig>
 ```
 
